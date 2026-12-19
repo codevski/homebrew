@@ -1,13 +1,13 @@
 cask "ps5upload" do
-  version "12.6.42"
+  version "13.1.45"
 
   on_arm do
-    sha256 "b8f2f2c2d29b92d24af73be5ae298ecb0f8834b89c67309e4d69d359e422e6a1"
+    sha256 "78297ece7553834e28da366aa0961acb676122cab80b64fbc7eaf57b94d6f648"
 
     url "https://github.com/phantomptr/ps5upload/releases/download/v#{version}/PS5Upload-#{version}-mac-arm64.dmg"
   end
   on_intel do
-    sha256 "4b472db375a3fc1984c27a3dfaed0430f0017443c2c94934524eed5c128fcbe1"
+    sha256 "3ccc1350aed3d43bcf943d428b4031ada2f087103074f4c9c773a8904e5d1d89"
 
     url "https://github.com/phantomptr/ps5upload/releases/download/v#{version}/PS5Upload-#{version}-mac-x64.dmg"
   end
